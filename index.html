@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khel Katta · 26 classic Indian and school games</title>
+<meta name="description" content="Khel Katta (खेळ कट्टा) is a free Android app with 26 classic Indian and school games: Ludo, Saap-Shidi, Carrom, Chess, Housie and more. Play with a friend or the computer. Offline, no ads, no sign-up.">
+<meta property="og:title" content="Khel Katta · खेळ कट्टा">
+<meta property="og:description" content="26 classic Indian and school games in one free app. Offline, no ads, no sign-up.">
+<meta property="og:image" content="https://prk94.github.io/khelkatta-support/assets/og.jpg">
+<meta property="og:url" content="https://prk94.github.io/khelkatta-support/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coming+Soon&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#111827);--card:light-dark(#fffdf8,#1a2233);--ink:light-dark(#1e293b,#e8edf5);--soft:light-dark(#475569,#a9b4c6);--blue:light-dark(#2563eb,#7aa7ff);--red:light-dark(#dc2626,#ff7b7b);--green:light-dark(#15803d,#6ee7a0);--amber:light-dark(#b45309,#fbbf6b);--rule:light-dark(#dbe6f7,#243049);--line:light-dark(#e6dfd0,#2b3548)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1080px;margin:0 auto}
+.hand{font-family:"Coming Soon","Comic Sans MS",cursive;font-weight:400}
+
+/* Hero: ruled notebook paper */
+header{background:repeating-linear-gradient(to bottom,transparent 0 31px,var(--rule) 31px 32px),var(--bg);border-bottom:2px solid var(--line)}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brand{display:flex;align-items:center;gap:14px;margin:0 0 18px}
+.brand img{width:64px;height:64px;border-radius:16px;box-shadow:0 6px 16px rgba(30,41,59,.18)}
+.brand b{display:block;font-size:20px;line-height:1.1}
+.brand span{color:var(--soft);font-size:15px}
+h1{font-size:clamp(38px,6.4vw,62px);line-height:1.08;margin:0 0 16px}
+h1 em{font-style:normal;color:var(--red)}
+.lead{font-size:clamp(18px,2.3vw,21px);line-height:1.5;margin:0 0 10px}
+.mr-line{font-size:19px;color:var(--soft);margin:0 0 22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 22px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;border:2px solid var(--ink)}
+.btn.soon{background:var(--ink);color:var(--bg);cursor:default}
+.btn.soon small{font-weight:700;opacity:.8;font-size:14px}
+.btn.ghost{color:var(--ink);background:transparent}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.chips li::before{content:"✓ ";color:var(--green)}
+.phone{justify-self:center;width:min(300px,78vw);background:#111827;border-radius:44px;padding:12px;box-shadow:0 30px 60px rgba(30,41,59,.28),0 0 0 2px rgba(255,255,255,.08);transform:rotate(2.5deg)}
+.phone img{display:block;width:100%;height:auto;border-radius:33px}
+
+/* Sections */
+main section{border-bottom:1px dashed var(--line)}
+main section:last-child{border-bottom:0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 8px}
+.sub{color:var(--soft);margin:0 0 26px;font-size:18px;max-width:640px}
+
+/* Games */
+.groups{display:grid;gap:28px}
+.group h3{font-size:20px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.group h3 i{font-style:normal;font-size:14px;font-weight:800;color:var(--soft);border:1.5px solid var(--line);border-radius:999px;padding:1px 10px}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px;margin:0;padding:0;list-style:none}
+.games li{background:var(--card);border:1.5px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:12px 14px}
+.games b{display:block;font-size:17px;line-height:1.3}
+.games span{color:var(--soft);font-size:15px;line-height:1.45;display:block;margin-top:2px}
+.board{--c:var(--blue)}.note{--c:var(--red)}.party{--c:var(--amber)}
+
+/* Screenshots */
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;margin:0;list-style:none}
+.shots li{flex:0 0 auto;width:clamp(190px,24vw,240px);scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:18px;border:1.5px solid var(--line)}
+.hint{color:var(--soft);font-size:15px;margin:4px 0 0}
+
+/* Why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.why div{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px 18px 16px}
+.why .hand{font-size:26px;line-height:1;display:block;margin-bottom:8px;color:var(--blue)}
+.why b{display:block;font-size:18px;margin-bottom:4px}
+.why p{margin:0;color:var(--soft);font-size:16px}
+
+/* Help */
+.faq{max-width:760px}
+details{border:1.5px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:10px}
+summary{cursor:pointer;padding:14px 18px;font-weight:800;font-size:17px;min-height:48px;list-style-position:inside}
+details p{margin:0;padding:0 18px 16px;color:var(--soft)}
+.contact{margin-top:26px;background:var(--card);border:2px solid var(--blue);border-radius:16px;padding:18px 20px;max-width:760px}
+.contact p{margin:0 0 4px}
+.mail{font-weight:800;font-size:20px;overflow-wrap:anywhere}
+
+footer{border-top:2px solid var(--line);color:var(--soft);font-size:15px;text-align:center}
+footer p{margin:0 0 6px}
+footer a{color:var(--soft)}
+
+@media(max-width:780px){.hero{grid-template-columns:minmax(0,1fr)}.phone{transform:none;width:min(260px,70vw)}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <div class="brand">
+        <img src="assets/icon-256.png" alt="Khel Katta app icon" width="64" height="64">
+        <div><b>Khel Katta</b><span>खेळ कट्टा · Android</span></div>
+      </div>
+      <h1 class="hand">The games from your school bench, in <em>one app</em>.</h1>
+      <p class="lead">Ludo, Saap-Shidi, Carrom, Chess, Housie and 21 more. Play with a friend on the same phone, or against the computer.</p>
+      <p class="mr-line" lang="mr">शाळेतले, कट्ट्यावरचे खेळ, आता एकाच ॲपमध्ये.</p>
+      <div class="cta">
+        <span class="btn soon" role="note">Coming soon to Google Play</span>
+        <a class="btn ghost" href="#games">See all 26 games</a>
+      </div>
+      <ul class="chips" aria-label="At a glance">
+        <li>Free</li><li>Works offline</li><li>No ads</li><li>No sign-up</li><li>For all ages</li>
+      </ul>
+    </div>
+    <div class="phone"><img src="assets/home.jpg" alt="Khel Katta's home screen: a grid of games such as Dots &amp; Boxes, Tic-Tac-Toe, Ludo and Saap-Shidi" width="540" height="1115"></div>
+  </div>
+</header>
+
+<main>
+  <section id="games" class="band">
+    <div class="wrap">
+      <h2 class="hand">26 games, one app</h2>
+      <p class="sub">Every game explains its rules before you start. Most can be played against the computer on Easy, Medium or Hard.</p>
+      <div class="groups">
+        <div class="group board">
+          <h3>Board games <i>9</i></h3>
+          <ul class="games">
+            <li><b>Ludo</b><span>2 to 4 players. Roll a six to come out and race your tokens home.</span></li>
+            <li><b>Saap-Shidi</b><span>Snakes &amp; Ladders: climb the ladders, slide down the snakes.</span></li>
+            <li><b>Ashta Chamma</b><span>Throw the cowries and race your pawns to the centre.</span></li>
+            <li><b>Chess</b><span>The classic, against a friend or the computer.</span></li>
+            <li><b>Checkers</b><span>Jump over pieces to capture them and get crowned.</span></li>
+            <li><b>Carrom</b><span>Flick the striker, pocket your coins and cover the queen.</span></li>
+            <li><b>Navakankari</b><span>Nine pieces each. Make a line of three to take a piece.</span></li>
+            <li><b>Vaghbakri</b><span>Tigers catch goats; goats trap the tigers.</span></li>
+            <li><b>Mancala</b><span>Sow seeds round the board and fill your store.</span></li>
+          </ul>
+        </div>
+        <div class="group note">
+          <h3>Notebook games <i>10</i></h3>
+          <ul class="games">
+            <li><b>Dots &amp; Boxes</b><span>Join the dots and close the most boxes.</span></li>
+            <li><b>Tic-Tac-Toe</b><span>Three in a row wins.</span></li>
+            <li><b>SOS</b><span>Spell S-O-S on the grid to score.</span></li>
+            <li><b>Four in a Row</b><span>Drop discs and connect four.</span></li>
+            <li><b>Five in a Row</b><span>Five in a line on a big grid.</span></li>
+            <li><b>Hangman</b><span>Guess the word one letter at a time.</span></li>
+            <li><b>Naav Gaav Phal Phool</b><span>Name, place, fruit and flower for one letter, in English, Marathi or Hindi.</span></li>
+            <li><b>Atlas</b><span>Name a place that starts with the last letter of the one before.</span></li>
+            <li><b>Bulls &amp; Cows</b><span>Crack the secret number from the clues.</span></li>
+            <li><b>Battleship</b><span>Find and sink the hidden ships.</span></li>
+          </ul>
+        </div>
+        <div class="group party">
+          <h3>Party and family games <i>7</i></h3>
+          <ul class="games">
+            <li><b>Housie</b><span>Mark your ticket as the numbers are called. Played for points only.</span></li>
+            <li><b>Raja Mantri Chor Sipahi</b><span>Pick a chit in secret. Can the Mantri find the Chor?</span></li>
+            <li><b>Rock Paper Scissors</b><span>The quickest way to decide anything.</span></li>
+            <li><b>Hand Cricket</b><span>Show your fingers to bat and bowl. Same number? Out!</span></li>
+            <li><b>Book Cricket</b><span>Flip the book open; the page number is your ball.</span></li>
+            <li><b>Jodya Lava</b><span>Turn over cards and find the matching pairs.</span></li>
+            <li><b>Popat Ude</b><span>Tap only when the thing called out really flies.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" class="band">
+    <div class="wrap">
+      <h2 class="hand">Take a look</h2>
+      <p class="sub">Real screens from the app, drawn like your old rough notebook.</p>
+      <ul class="shots" aria-label="App screenshots">
+        <li><img src="assets/shot-1.jpg" alt="26 games in one app: the home screen" width="540" height="960" loading="lazy"></li>
+        <li><img src="assets/shot-2.jpg" alt="Ludo for 2 to 4 players" width="540" height="960" loading="lazy"></li>
+        <li><img src="assets/shot-3.jpg" alt="Saap-Shidi board with snakes and ladders" width="540" height="960" loading="lazy"></li>
+        <li><img src="assets/shot-4.jpg" alt="Ashta Chamma with cowries" width="540" height="960" loading="lazy"></li>
+        <li><img src="assets/shot-5.jpg" alt="Chess against the computer" width="540" height="960" loading="lazy"></li>
+        <li><img src="assets/shot-6.jpg" alt="Carrom board with the striker" width="540" height="960" loading="lazy"></li>
+        <li><img src="assets/shot-7.jpg" alt="Dots and Boxes game" width="540" height="960" loading="lazy"></li>
+        <li><img src="assets/shot-8.jpg" alt="Housie ticket and called numbers" width="540" height="960" loading="lazy"></li>
+      </ul>
+      <p class="hint">Swipe or scroll sideways for more.</p>
+    </div>
+  </section>
+
+  <section id="why" class="band">
+    <div class="wrap">
+      <h2 class="hand">Made for families</h2>
+      <p class="sub">Simple to pick up for children, and still a good game for grown-ups.</p>
+      <div class="why">
+        <div><span class="hand">1 phone</span><b>Play together</b><p>Two to four players take turns on the same phone. No accounts, no waiting.</p></div>
+        <div><span class="hand">vs 🤖</span><b>Or beat the computer</b><p>Choose Easy, Medium or Hard, and play whenever you are on your own.</p></div>
+        <div><span class="hand">offline</span><b>No internet needed</b><p>Every game works on a train, in the village or in flight mode.</p></div>
+        <div><span class="hand">safe</span><b>No ads, no data</b><p>No ads, no chat and nothing to buy. Names you type stay on your phone. <a href="privacy-policy.html">Privacy policy</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="help" class="band">
+    <div class="wrap">
+      <h2 class="hand">Help</h2>
+      <p class="sub">Quick answers. Still stuck? Write to us.</p>
+      <div class="faq">
+        <details><summary>Is Khel Katta really free?</summary><p>Yes. There are no ads and nothing to buy inside the app. Scores are points only, with no money, betting or prizes.</p></details>
+        <details><summary>Does it need the internet?</summary><p>No. Every game works offline. When you open the app with internet on, Google Play may offer a newer version to install.</p></details>
+        <details><summary>What data does the app collect?</summary><p>None. The player names and game choices you type stay on your phone. Read the <a href="privacy-policy.html">privacy policy</a>.</p></details>
+        <details><summary>How do I clear saved names and choices?</summary><p>On Android, open Settings → Apps → Khel Katta → Storage → Clear storage. Uninstalling the app removes them too.</p></details>
+        <details><summary>Why does the app ask me to update?</summary><p>When a new version is out on Google Play, Khel Katta asks you to install it before you keep playing, so everyone gets the latest fixes. The update is free.</p></details>
+        <details><summary>Is it safe for children?</summary><p>Yes. It has no ads, no chat, no contact with strangers and no links out of the app. Parents should still keep an eye on screen time.</p></details>
+      </div>
+      <div class="contact">
+        <p>Found a bug, or want a new game added?</p>
+        <p class="mail"><a href="mailto:khelkatta.support@gmail.com">khelkatta.support@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <p>© 2026 Khel Katta · Made in India</p>
+  <p><a href="privacy-policy.html">Privacy policy</a> · <a href="terms.html">Terms and conditions</a> · <a href="mailto:khelkatta.support@gmail.com">Contact</a></p>
+</footer>
+</body>
+</html>
